@@ -1,0 +1,1 @@
+$data modify storage progressive_text:text print_string set value "$(string)"
